@@ -1,0 +1,110 @@
+
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8ee;
+}
+
+/* Header Styling */
+header {
+    background-color: #151515;
+    color: white;
+    padding: 15px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Logo Styling */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo h1 {
+    color: #ffc629;
+    font-size: 28px;
+    margin: 0;
+}
+
+.logo p {
+    color: white;
+    font-size: 11px;
+    margin: 4px 0 0;
+}
+
+/* Navigation Styling */
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffc629;
+}
+
+/* Cart and Button Styling */
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cart {
+    background-color: #d92323;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+#theme-button {
+    background-color: #ffc629;
+    color: #151515;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#theme-button:hover {
+    background-color: white;
+}
+
+/* Mobile Screen Styling */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .header-buttons {
+        justify-content: center;
+    }
+}
