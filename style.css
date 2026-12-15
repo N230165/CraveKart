@@ -150,6 +150,25 @@ nav a:hover {
 }
 
 
+/* Music Button */
+#music-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #ffc629;
+    color: #151515;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#music-button:hover {
+    background-color: #d92323;
+    color: white;
+}
+
 /* About Section */
 .about {
     background-color: #fff8ee;
