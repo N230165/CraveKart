@@ -4,13 +4,13 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #fff8ee;
+    background-color:#151515;
 }
 
 /* Header Styling */
 header {
     background-color:#151515;
-    color: white;
+    color: yellow;
     padding: 15px 35px;
     display: flex;
     justify-content: space-between;
@@ -80,7 +80,7 @@ nav a:hover {
 
 #theme-button {
     background-color: #ffc629;
-    color: #151515;
+    color:#151515;
     border: none;
     padding: 10px 15px;
     border-radius: 20px;
@@ -227,70 +227,43 @@ nav a:hover {
 
 
 
-/* Menu Section */
-.menu {
+
+
+/* Footer Section */
+.footer {
     background-color: #151515;
     color: white;
-    padding: 40px;
     text-align: center;
+    padding: 30px 20px;
 }
-
-.menu h2 {
+.footer h2 {
     color: #ffc629;
     font-size: 30px;
+    margin-bottom: 5px;
+}
+.footer p {
+    font-size: 14px;
+}
+.footer-links {
+    margin: 20px 0;
+}
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
 }
 
-.menu-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    margin-top: 30px;
+.footer-text {
+    color: #ffc629;
 }
 
-.food-card {
-    background-color: white;
-    color: black;
-    padding: 15px;
-    border-radius: 10px;
-}
-
-.food-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.food-card h3 {
-    color: #d92323;
-}
-
-.food-card h4 {
-    color: #151515;
-    font-size: 18px;
-}
-
-.food-card button {
-    background-color: #ffc629;
-    color: black;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-.food-card button:hover {
+.top-button {
+    display: inline-block;
     background-color: #d92323;
     color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
 }
 
-/* Mobile View */
-@media (max-width: 600px) {
-    .menu-container {
-        grid-template-columns: 1fr;
-    }
-
-    .menu {
-        padding: 25px;
-    }
-}
